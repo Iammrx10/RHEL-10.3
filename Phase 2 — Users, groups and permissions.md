@@ -1,4 +1,4 @@
-# **Phase 1 – Practical Projects: Linux User, Group, Permission and Sudo Administration**
+# **Phase 2 – Practical Projects: Linux User, Group, Permission and Sudo Administration**
 
 
 
@@ -62,6 +62,7 @@ getent group Finance
 - `groupadd`: Creates a new group.
 - `getent`: Retrieves account and group information.
 - `/etc/group`: Stores local group information.
+
 
 ### **Step 2. Create employee accounts**
 
@@ -131,6 +132,7 @@ cat /etc/group
 ```
 
 **Expected outcome:** Four employee accounts exist, each associated with the appropriate department.
+
 
 # **Project 2: Linux File Permission and Access Control Lab**
 
@@ -276,6 +278,7 @@ Expected results
 
 Note: These tests assume the users are not members of other departmental groups and that the directories have the permissions configured above.
 
+
 # **Project 3: Sudo Privilege Management Lab**
 
 Practical Lab 03
@@ -394,6 +397,7 @@ Expected result: John should not have permission to execute unrestricted sudo co
 
 **Security lesson:** Employees should receive only the privileges necessary to perform their responsibilities. Avoid giving everyone unrestricted root access.
 
+
 # **Final Project: Documented Enterprise User-Management Environment**
 
 Final deliverable
@@ -416,39 +420,6 @@ At the end of the three projects, you should have a working Linux environment th
 
 **Project completion**
 
-### **15/15**
-
-Create four employee accounts
-
-Create three departmental groups
-
-Assign employees to their departmental groups
-
-Set employee passwords
-
-Create the company directory structure
-
-Create departmental documents
-
-Configure ownership using chown
-
-Configure permissions using chmod
-
-Verify permissions using ls -l
-
-Test access using sudo -u
-
-Configure the sysadmins group
-
-Configure sudoers using visudo
-
-Validate sudo configuration using visudo -c
-
-Test authorized and unauthorized sudo access
-
-Document command outputs and screenshots
-
-Reset checklist
 
 ## **3. Documentation template**
 
