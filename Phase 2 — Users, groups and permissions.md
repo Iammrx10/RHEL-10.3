@@ -514,15 +514,14 @@ its relevance to enterprise Linux administration.
 
 Official reference for users, groups, permissions and sudo.
 
-[RHEL 9 documentation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9?utm_source=chatgpt.com)
+[RHEL 9 documentation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9)
 
-[RHEL 用户和组管理：Linux 系统管理实战 | LabEx](https://images.openai.com/static-rsc-4/XfccKhMabnhX6tAuVMqrau9r_4xl31u0nNfinZIF32rWHLhXoJ7bVyyk-jS5RdduRKHJq5WaobaNJaf-vGna3TAcVXTUgy4cvchApYsT9rB9EUud4DzqXhzp62mnFiZ-zTP0mPf9cwreiK-9FoX8Avlv1htu71gG4j9Dpc3NQ1U?purpose=inline)
 
 **Red Hat Enable Sysadmin**
 
 Practical Linux administration tutorials and examples.
 
-[Explore tutorials](https://www.redhat.com/sysadmin/?utm_source=chatgpt.com)
+[Explore tutorials](https://www.redhat.com/sysadmin/)
 
 [Understanding the man pages in Linux](https://images.openai.com/static-rsc-4/UCtGEIyBNl7mgLBmNacgrrLy8e5fLVJIqCSJ8osn0WN0a5TiEMolKUo-Tec8QgkIiInjrhxgsCobjhKakT-1UpiNIke40KrXFcZWy2NmGr6Pq1thAUGhsLz9BiEGpu5K6sawZ0t8EgzidWlYK17E4r1hod0__QlA5oVd7cpBFZg?purpose=inline)
 
