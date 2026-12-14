@@ -5,6 +5,9 @@
 ![RHCSA](https://img.shields.io/badge/Certification-RHCSA_Preparation-blue)
 ![Status](https://img.shields.io/badge/Status-In_Progress-orange)
 
+
+<img width="750" height="483" alt="image" src="https://github.com/user-attachments/assets/01d2be03-3972-4067-bce0-529dfa5a7966" />
+
 A hands-on Linux System Administration learning repository focused on **Red Hat Enterprise Linux (RHEL) 10.3**, practical system administration, troubleshooting, security and RHCSA exam preparation.
 
 This repository documents my learning journey through structured labs, practical exercises, command-line operations and real-world administration scenarios.
@@ -226,10 +229,6 @@ These are future learning goals and will be documented as the repository develop
 **Repository:** [RHEL-10.3](https://github.com/Iammrx10/RHEL-10.3)
 
 *"No system is safe. Linux is the backbone of all technology infrastructures."* 🐧🔐
-
-
-<img width="750" height="483" alt="image" src="https://github.com/user-attachments/assets/01d2be03-3972-4067-bce0-529dfa5a7966" />
-
 
 
 
