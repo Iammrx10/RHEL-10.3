@@ -777,7 +777,7 @@ systemctl list-timers --all
 Timers are particularly useful when you want scheduled jobs managed and monitored through systemd.
 
 
-# **.Mini-project: Linux Service Monitoring and Troubleshooting Lab**
+# **10.Mini-project: Linux Service Monitoring and Troubleshooting Lab**
 
 Major practical project
 
@@ -938,7 +938,7 @@ Document:
 - Cron configuration.
 - Screenshots of successful tests.
 
-# **12. RHCSA examination preparation**
+# **11. RHCSA examination preparation**
 
 For RHCSA preparation, pay particular attention to these practical objectives:
 
@@ -962,7 +962,7 @@ Do not just memorise commands. Practise completing administrative tasks without 
 
 Official documentation for RHEL system administration.
 
-[RHEL 9 Documentation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9?utm_source=chatgpt.com)
+[RHEL 9 Documentation](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9)
 
 [Understanding Man Pages in Linux \[Beginner's Guide\]](https://images.openai.com/static-rsc-4/OE2XJw33ebcw5fGXDkKQrQmdvSyGJ6uvn2zryEHu-3O_u0WV3JwQcjuH0omlGRQd3Nm6w275avoJ3lv_zw0-FEwtfqOy05TXG4wW3meAr1iXB5uNKCH3rUTN22DUTzowwMw4s8fWmmVckATFzWErgEM21Qj3o_4VYpWJ93gUcLw?purpose=inline)
 
@@ -976,75 +976,5 @@ man systemctl
 man journalctl
 man crontab
 ```
-
-[HUB - Bridge the Gap](https://images.openai.com/static-rsc-4/cEjKzJQSexEtSbcj341a8J_Q_8n7qdGfUdHmwZ8ppoc24gxhCjMeavqpBx9RpPeslqN_C9ZkhwbyFrk2ppdt61WZ16DzEgG1lebzV9sQ1tpLFR7Pe2GF_nwpFYI6986vMPHLLU9QZXuXZewxicZ2wr6KIEjMDjP8Gw6Xl4apvLI?purpose=inline)
-
-**Red Hat Learning**
-
-Explore free learning resources and administration courses.
-
-[Red Hat Training](https://www.redhat.com/en/services/training-and-certification?utm_source=chatgpt.com)
-
-[Embrace systemd-resolved | Ctrl blog](https://images.openai.com/static-rsc-4/-BwNrL3xy6bF0eaFTXPL8T_9AAg9-xkbIbdzxIAIvJdCq8fZ3kOp_Z9zpMMVqSUnCPwyc1wMUiJg8IF4sjtYXtR2Pw45jihcpteuv99hcCuBku4erjdaImERpdLRhKy4vLJ15pAqWRvIN0KKZyY9gkslQc2ENW4VaZPAP3-mSIs?purpose=inline)
-
-**systemd Documentation**
-
-Learn about units, services, targets and timers.
-
-[systemd Manual](https://www.freedesktop.org/software/systemd/man/latest/?utm_source=chatgpt.com)
-
-## **14. Phase 3 completion checklist**
-
-Use this checklist to track your progress.
-
-**Your Phase 3 progress**
-
-# **0%**
-
-0 of 16 tasks completed
-
-Explain Linux processes, PID and PPID.
-
-Identify and terminate processes safely.
-
-Manage foreground and background processes.
-
-Understand Linux signals and priorities.
-
-Explain systemd and PID 1.
-
-Manage services using systemctl.
-
-Understand systemd targets and boot sequence.
-
-Install and configure Apache on RHEL.
-
-Investigate failed systemd services.
-
-Read and filter logs using journalctl.
-
-Configure persistent journald storage.
-
-Monitor CPU, RAM and disk consumption.
-
-Create a backup script.
-
-Schedule recurring jobs using cron.
-
-Understand systemd timers.
-
-Complete and document the mini-project.
-
-Reset checklist
-
-## **My recommendation**
-
-Do not rush through this phase. Process management, systemd, journald and troubleshooting are fundamental skills for a Linux System Administrator.
-
-They will also become useful when you eventually transition towards Linux Kernel Testing, where understanding processes, system behaviour, logs and failures is essential.
-
-**Your guiding principle for this phase:**
-
-Build → Start → Monitor → Break → Investigate → Fix → Document.
 
 Your next phase should be **Phase 4 — Storage Management, Partitions, Filesystems, LVM and Swap**, which will build on your RHEL administration skills.
