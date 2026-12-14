@@ -1,7 +1,5 @@
 # **Phase 3 — Processes, systemd and System Services**
 
-Weeks 5–6
-
 RHCSA Preparation
 
 RHEL 9/10
@@ -221,9 +219,7 @@ kill -CONT PID
 
 # **4. Understanding systemd**
 
-[Linux from Power-Up to User. Understanding the Linux boot process is… | by Shlomi Menahem | Mar, 2026 | Medium](https://images.openai.com/static-rsc-4/OAXvDRMcU968_yKAw6uJFIkNIoOelasHm06KpfIvgHNPipw5xYI7BcQhWwfQOvvyLmrtc7T1zYOeFJyalKu1sfK1cvnlG1mS3BpEWOlB4TuBTq7F7QfGXhPubjysQ08Fcrz4s3NTlQ9N0cgPPPpvsH_Z1dh5OhOWRpB0PUTm1iI?purpose=inline)
-
-[medium.com](https://medium.com/%40shlomi.menahem/linux-from-power-up-to-user-0495e6d4676d?utm_source=chatgpt.com)
+<img width="1200" height="800" alt="Linux boot process" src="https://github.com/user-attachments/assets/aee8c457-cc9e-43ac-862a-50d6c35360ee" />
 
 Systemd is the system and service manager used by modern RHEL systems.
 
@@ -395,9 +391,7 @@ sudo systemctl isolate multi-user.target
 
 # **5. Understanding the Linux boot process**
 
-[Boot Process - Red Hat Enterprise Linux 7 - INTERMEDIATE - Skillsoft](https://images.openai.com/static-rsc-4/mo19rL5AacsHRm9NhXi8fpDG9JS7rDwLz0HO5pk9RqP7smq9kjbi0EQVCXWumucEQla4sHnmPy9djs9LmxvqTKZVvoGSsh8QzQ6thz0fPUxBVTuufYHQXuI5XsdKo8rGfhioK1fJTl_Lk-KAUmAbI36gUH2CQW4_TpJ76YlEARk?purpose=inline)
-
-[skillsoft.com](https://www.skillsoft.com/course/boot-process-0c0fe909-feaf-11e6-8638-0242c0a80b06?utm_source=chatgpt.com)
+<img width="1280" height="720" alt="the boot process" src="https://github.com/user-attachments/assets/c66b8227-200f-4fb2-849c-f45b06f0a9a2" />
 
 When you power on a Linux server, several components work together to bring the operating system online.
 
@@ -439,9 +433,8 @@ For this practical exercise, we will install Apache HTTP Server.
 
 Apache is a web server that allows a Linux machine to host websites.
 
-[How to install a LAMP stack on Oracle Linux  | Our Code World](https://images.openai.com/static-rsc-4/8zDod_LC7ab0v6OeACPjrGFLzXQ4Jezl91pc3Nf6X3o5w18Szj27mmMV4P7Tsv3h8d3m5UeBkUadMeUnvLnkq45HVN2iCv_H-6mZ4brNU3iyASYAmHYtQdpxq4lEuJdmEKGFqItILoxfjNtWTG06jEDfWqTE7JWY2W3U3RvKb6s?purpose=inline)
+<img width="700" height="501" alt="apache" src="https://github.com/user-attachments/assets/2b7d0ed4-ed1c-4c52-91b3-4c767c09b4f5" />
 
-[ourcodeworld.com](https://ourcodeworld.com/articles/read/1445/how-to-install-a-lamp-stack-on-oracle-linux?utm_source=chatgpt.com)
 
 ### **Practical Lab 2: Install and configure Apache**
 
@@ -783,41 +776,8 @@ systemctl list-timers --all
 
 Timers are particularly useful when you want scheduled jobs managed and monitored through systemd.
 
-# **10. Practical labs — Weeks 5–6**
 
-These are the exercises you should complete before moving to Phase 4.
-
-## **Week 5 — Process and service management**
-
-Week 5
-
-| Lab   | Practical exercise                  |
-| ----- | ----------------------------------- |
-| Lab 1 | Linux Process Management            |
-| Lab 2 | Foreground and Background Processes |
-| Lab 3 | Signals and Process Priorities      |
-| Lab 4 | Install and Configure Apache        |
-| Lab 5 | Manage Services Using systemctl     |
-| Lab 6 | Understand systemd Targets and Boot |
-
-**Week 5 deliverable:** A working RHEL server with Apache installed, configured and managed through systemd.
-
-## **Week 6 — Logging, monitoring and automation**
-
-Week 6
-
-| Lab   | Practical exercise                       |
-| ----- | ---------------------------------------- |
-| Lab 1 | Investigate Failed systemd Services      |
-| Lab 2 | Investigate System Logs Using journalctl |
-| Lab 3 | Configure Persistent Journal Logging     |
-| Lab 4 | Investigate CPU and Memory Consumption   |
-| Lab 5 | Create an Automated Backup Using Cron    |
-| Lab 6 | Explore systemd Timers                   |
-
-**Week 6 deliverable:** A documented monitoring and troubleshooting environment with automated backup scheduling.
-
-# **11. Mini-project: Linux Service Monitoring and Troubleshooting Lab**
+# **.Mini-project: Linux Service Monitoring and Troubleshooting Lab**
 
 Major practical project
 
